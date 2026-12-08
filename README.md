@@ -4,7 +4,7 @@
 
 **A virtual tabletop where the game master narrates without hunting for information, and players feel like they're sitting at the same table.**
 
-🇺🇸 English | [🇧🇷 Português](README.pt-BR.md)
+🇺🇸 English | [🇧🇷 Português](README.pt-br.md)
 
 ![Status](https://img.shields.io/badge/status-planning-8b5cf6)
 
@@ -56,13 +56,30 @@ The first supported system is **Ordem Paranormal**. The table itself is system-a
 
 Each phase is only considered done when it is complete, polished and tested.
 
+## Documentation
+
+Project documentation (in Brazilian Portuguese) lives in [`Docs/`](Docs):
+
+- [Product vision and personas](Docs/01-visao-do-produto.md)
+- [Functional requirements](Docs/02-requisitos-funcionais.md)
+- [Non-functional requirements](Docs/03-requisitos-nao-funcionais.md)
+- [Business rules](Docs/04-regras-de-negocio.md)
+
 ## Tech stack
 
-To be defined. The app will be web-first, designed so it can later become a mobile app.
+- **Frontend:** React, Vite, TypeScript
+- **Backend:** Node.js on Vercel Functions
+- **Database, auth and realtime:** Supabase (Postgres, Discord login, Realtime)
+- **File storage:** Cloudflare R2
+- **Validation:** Zod
+- **Testing:** Vitest, Playwright
+- **Monorepo:** pnpm workspaces
+
+Web-first, designed to become a mobile app later (PWA, then Capacitor).
 
 ## Status
 
-🚧 In planning: product vision and personas are done; requirements are next.
+🚧 In planning: vision, requirements and business rules are done; domain modeling is next.
 
 ## Disclaimer
 

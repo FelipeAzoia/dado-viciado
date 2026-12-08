@@ -1,6 +1,6 @@
 # Dado Viciado — Visão do Produto e Personas
 
-> Última atualização: 01/12/2026
+> Última atualização: 06/12/2026
 
 ## O problema
 
@@ -91,9 +91,31 @@ As fichas seguem as regras do sistema, mas aceitam ajustes manuais. As criaturas
 - Cada campanha **escolhe** quais fichas, criaturas e tokens da biblioteca participam dela. Na hora de jogar, só aparece o que foi escolhido.
 - Em Ordem Paranormal, começa-se pela **ficha padrão**.
 
-### Arquitetura (sugestão inicial; arquitetura e stack serão decididas depois)
+### Arquitetura (decidida em 06/12/2026)
 
 Cada sistema é um **módulo no código**, com ficha, cálculos e visual próprios. Um sistema novo é um módulo novo, sem mexer no resto da mesa. Não há editor visual de fichas.
+
+Tudo hospedado na nuvem em planos gratuitos, sempre no ar, sem depender do PC de ninguém.
+
+| Camada | Escolha |
+| --- | --- |
+| Front | React + Vite + TypeScript |
+| Mapa | PixiJS ou Konva (decidir na Fase 3) |
+| Back | Node.js em funções da Vercel, só para o que precisa de servidor |
+| Banco e login | Supabase (Postgres + Auth, com login pelo Discord) |
+| Tempo real | Supabase Realtime (broadcast e presence) |
+| Arquivos | Cloudflare R2 |
+| Validação | Zod, compartilhado entre front e back |
+| Testes | Vitest + Playwright |
+| Monorepo | pnpm workspaces (+ Turborepo, opcional) |
+| Deploy | Vercel (plano Hobby) |
+
+Princípios de arquitetura:
+
+- Regras de visibilidade aplicadas no banco (RLS do Supabase), nunca só no front.
+- O resultado do dado é sorteado antes da animação; a física só mostra o resultado.
+- Eventos de tempo real com nomes e tipos definidos em `packages/shared`.
+- App futuro: PWA e depois Capacitor, reaproveitando a interface web.
 
 ## Identidade visual e referências
 
@@ -127,8 +149,11 @@ As fichas vêm antes da mesa porque são o problema número um do mestre, e os t
 - Visual: um roxo mais claro, para não poluir a interface.
 - Sem monetização: o projeto é para amigos.
 - Idioma: README em inglês e em português. Todo o resto (specs, requisitos, regras de negócio, interface) em português do Brasil.
+- Hospedagem: na nuvem, em planos gratuitos. Stack na seção "Arquitetura".
+- Biblioteca: criaturas padrão do sistema disponíveis para todos; o resto é pessoal e pode ser compartilhado dentro do sistema ou exportado em JSON.
+- Visibilidade: o jogador vê só a própria ficha; o mestre vê as fichas que os jogadores trouxeram para a campanha; fichas de criatura só o mestre vê.
 
 ### Em aberto
 
-- [ ] Arquitetura e stack técnica (web primeiro, preparada para virar app).
 - [ ] Visual detalhado (telas, tipografia, tons exatos): definir quando cada fase começar.
+- [ ] Biblioteca de renderização do mapa (PixiJS ou Konva): definir na Fase 3.
