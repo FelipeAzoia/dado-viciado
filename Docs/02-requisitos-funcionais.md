@@ -217,7 +217,7 @@ Como jogador, quero criar meu personagem passo a passo, para não esquecer nada.
 
 - Os 4 passos aparecem numa barra no topo, com o passo atual destacado.
 - Dá para voltar a um passo anterior sem perder o que já foi preenchido.
-- O jogador pode sair no meio e continuar depois. *(sugestão)*
+- A ficha é salva automaticamente a cada alteração. O jogador pode sair no meio e continuar depois.
 
 **RF-26 · Passo 1: Atributos**
 
@@ -282,7 +282,7 @@ Como jogador, quero ver de onde vem cada número da minha ficha.
 
 Como jogador, quero subir o NEX do meu personagem sem refazer as contas.
 
-- Ao mudar o NEX, o sistema recalcula PV, PE e Sanidade máximos sozinho.
+- Ao mudar o NEX, o sistema recalcula PV, PE e Sanidade máximos sozinho, e os valores atuais sobem na mesma quantidade (12/20 com o máximo indo para 25 vira 17/25).
 - O resto (atributos, perícias, poderes, trilha) fica com o jogador. A ficha mostra o que ainda falta escolher naquele NEX, como "1 aumento de atributo disponível".
 - Se o jogador passar do que tem direito, aparece um aviso com confirmação, sem bloquear (RN-14).
 
@@ -701,6 +701,7 @@ Como mestre, quero mostrar o rosto do NPC enquanto narro, para os jogadores sabe
 
 - O mestre entrega um documento a um jogador, por exemplo uma carta ou um item.
 - O documento fica na **pasta de pistas** do jogador, para reler quando quiser (RN-38).
+- O mestre pode recolher um documento da pasta de um jogador, por exemplo se a carta foi roubada ou destruída na história (RN-43).
 
 **RF-89 · Compartilhar da pasta de pistas**
 
@@ -737,7 +738,7 @@ Estas regras vão para o documento de Regras de Negócio. Aqui ficam só listada
 | RN-12 | Cada token de criatura colocado no mapa é uma instância com vida própria, mostrada em cima do token. Mudar a vida de uma instância não altera o modelo nem as outras instâncias. A instância fica salva no banco de dados junto com a sessão enquanto o token existir, e é apagada junto com o token. |
 | RN-13 | Compartilhar uma ficha (de personagem ou de criatura) ou um homebrew sempre gera uma cópia independente na biblioteca de quem recebe. O que um muda não afeta o outro. |
 | RN-14 | As regras de criação, de subida de NEX e de limites do inventário orientam, mas não bloqueiam: o sistema mostra o que sobra e pede confirmação quando um limite é ultrapassado. |
-| RN-15 | Todo valor calculado da ficha é base (regras do sistema) + soma dos bônus ativos, e a ficha mostra essa composição. Na subida de NEX, só PV, PE e Sanidade máximos são recalculados sozinhos. |
+| RN-15 | Todo valor calculado da ficha é base (regras do sistema) + soma dos bônus ativos, e a ficha mostra essa composição. Na subida de NEX, só PV, PE e Sanidade máximos são recalculados sozinhos, e os valores atuais sobem na mesma quantidade. |
 | RN-16 | O bônus de um item só entra na conta quando o item está marcado "em uso". A marcação é livre, sem limite de quantidade ou tipo. |
 | RN-17 | Adicionar algo do catálogo (padrão ou homebrew) copia o item para a ficha. Mudanças na ficha valem só para ela, e correções no catálogo não mudam fichas que já usam o item. |
 | RN-18 | Por enquanto, homebrew cria só conteúdo (rituais, itens, habilidades, poderes, criaturas), nunca regras (classe, origem, trilha). Só os homebrews ativados pelo mestre valem na campanha. |
@@ -764,6 +765,7 @@ Estas regras vão para o documento de Regras de Negócio. Aqui ficam só listada
 | RN-39 | O caderno do mestre, os NPCs e os documentos ainda não mostrados só o mestre vê. |
 | RN-40 | Só o mestre controla o tracker de combate. Todos veem a ordem completa, com nome e imagem. |
 | RN-41 | NPCs ficam na biblioteca pessoal do mestre e podem ser reusados em várias campanhas. Cada campanha escolhe quais NPCs usa. |
+| RN-43 | O mestre pode recolher um documento da pasta de pistas de um jogador. O jogador deixa de ter acesso a ele. |
 | RN-42 | O mestre mostra uma coisa por vez na tela (um documento ou um retrato de NPC) e escolhe quem vê: todos os jogadores ou só alguns. Mostrar algo novo fecha o anterior. |
 
 ## Pontos em aberto
@@ -778,4 +780,4 @@ Estas regras vão para o documento de Regras de Negócio. Aqui ficam só listada
 
 ## Próximos passos
 
-Todas as fases estão levantadas: 90 requisitos funcionais e 42 regras de negócio. A versão completa e atualizada das regras está em `04-regras-de-negocio.md`.
+Todas as fases estão levantadas: 90 requisitos funcionais e 43 regras de negócio. A versão completa e atualizada das regras está em `04-regras-de-negocio.md`.

@@ -2,7 +2,7 @@
 
 > Última atualização: 15/12/2026
 
-As regras da **mesa** (RN-01 a RN-42) valem para qualquer sistema de RPG. As regras do **sistema** (OP-01 em diante) são de Ordem Paranormal e ficam no módulo dele. A coluna "Usada em" liga cada regra aos requisitos funcionais. Os IDs não mudam, mesmo quando a regra muda de seção.
+As regras da **mesa** (RN-01 a RN-43) valem para qualquer sistema de RPG. As regras do **sistema** (OP-01 em diante) são de Ordem Paranormal e ficam no módulo dele. A coluna "Usada em" liga cada regra aos requisitos funcionais. Os IDs não mudam, mesmo quando a regra muda de seção.
 
 ## Papéis e permissões
 
@@ -36,7 +36,7 @@ As regras da **mesa** (RN-01 a RN-42) valem para qualquer sistema de RPG. As reg
 | RN-07 | Visibilidade das fichas: o jogador vê só as próprias; o mestre vê as fichas vinculadas à campanha; as criaturas só o mestre vê. A regra é aplicada no banco de dados, não só na tela. | RF-13, RF-23, RF-24, RF-65 |
 | RN-10 | Não existe estado "morto": um personagem com PV 0 continua igual, vinculado e editável. | RF-31 |
 | RN-14 | As regras de criação, de subida de NEX e de limites do inventário orientam, mas não bloqueiam: o sistema mostra o que sobra e pede confirmação quando um limite é ultrapassado. | RF-26, RF-34, RF-40 |
-| RN-15 | Todo valor calculado da ficha é base (regras do sistema) + soma dos bônus ativos, e a ficha mostra essa composição. Na subida de NEX, só PV, PE e Sanidade máximos são recalculados sozinhos. | RF-32, RF-34 |
+| RN-15 | Todo valor calculado da ficha é base (regras do sistema) + soma dos bônus ativos, e a ficha mostra essa composição. Na subida de NEX, só PV, PE e Sanidade máximos são recalculados sozinhos, e os valores atuais sobem na mesma quantidade (12/20 com o máximo indo para 25 vira 17/25). | RF-32, RF-34 |
 | RN-16 | O bônus de um item só entra na conta quando o item está marcado "em uso". A marcação é livre, sem limite de quantidade ou tipo. | RF-32, RF-40 |
 
 ## Criaturas, NPCs e tokens
@@ -79,6 +79,7 @@ As regras da **mesa** (RN-01 a RN-42) valem para qualquer sistema de RPG. As reg
 | RN-35 | As regras do modo ativo valem sobre as preferências dos jogadores: câmera presa vale sobre navegar livre, e a exibição definida pelo modo vale sobre a escolha de cada um (RN-33). | RF-77, RF-79 |
 | RN-38 | Documentos pertencem à campanha toda. Documento mostrado some para todos quando o mestre fecha. Documento entregue fica na pasta de pistas do jogador, que pode acessá-lo a qualquer momento e mostrá-lo aos outros. | RF-86, RF-87, RF-88, RF-89 |
 | RN-42 | O mestre mostra uma coisa por vez na tela (um documento ou um retrato de NPC) e escolhe quem vê: todos os jogadores ou só alguns. Mostrar algo novo fecha o anterior. | RF-85, RF-87 |
+| RN-43 | O mestre pode recolher um documento da pasta de pistas de um jogador, por exemplo se a carta foi roubada ou destruída na história. O jogador deixa de ter acesso a ele. | RF-88 |
 | RN-40 | Só o mestre controla o tracker de combate. Todos veem a ordem completa, com nome e imagem. | RF-90 |
 
 ## Regras do sistema Ordem Paranormal
