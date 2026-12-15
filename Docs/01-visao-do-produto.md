@@ -99,7 +99,7 @@ Tudo hospedado na nuvem em planos gratuitos, sempre no ar, sem depender do PC de
 
 | Camada | Escolha |
 | --- | --- |
-| Front | React + Vite + TypeScript |
+| Front | React + Vite + TypeScript, com React Router e Tailwind CSS (sem TanStack Query, Zustand ou Radix UI) |
 | Mapa | PixiJS ou Konva (decidir na Fase 3) |
 | Back | Node.js em funções da Vercel, só para o que precisa de servidor |
 | Banco e login | Supabase (Postgres + Auth, com login pelo Discord) |
@@ -109,6 +109,8 @@ Tudo hospedado na nuvem em planos gratuitos, sempre no ar, sem depender do PC de
 | Testes | Vitest + Playwright |
 | Monorepo | pnpm workspaces (+ Turborepo, opcional) |
 | Deploy | Vercel (plano Hobby) |
+
+As decisões técnicas completas estão em `08-decisoes-tecnicas.md`.
 
 Princípios de arquitetura:
 

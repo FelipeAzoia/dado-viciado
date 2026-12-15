@@ -64,10 +64,12 @@ A documentação do projeto fica em [`Docs/`](Docs):
 - [Regras de negócio](Docs/04-regras-de-negocio.md)
 - [Modelo de domínio](Docs/05-modelo-de-dominio.md)
 - [Casos de uso](Docs/06-casos-de-uso.md)
+- [Drivers arquiteturais](Docs/07-drivers-arquiteturais.md)
+- [Decisões técnicas](Docs/08-decisoes-tecnicas.md)
 
 ## Stack técnica
 
-- **Front-end:** React, Vite, TypeScript
+- **Front-end:** React, Vite, TypeScript, React Router, Tailwind CSS
 - **Back-end:** Node.js em funções da Vercel
 - **Banco, login e tempo real:** Supabase (Postgres, login pelo Discord, Realtime)
 - **Arquivos:** Cloudflare R2
@@ -79,7 +81,7 @@ Web primeiro, pensada para virar app depois (PWA e, em seguida, Capacitor).
 
 ## Status
 
-🚧 Em planejamento: visão, requisitos, regras de negócio e modelo de domínio e casos de uso concluídos; os drivers arquiteturais são o próximo passo.
+🚧 Em planejamento: visão, requisitos, regras de negócio e modelo de domínio, casos de uso, drivers arquiteturais e decisões técnicas concluídos; os ADRs são o próximo passo.
 
 ## Aviso
 

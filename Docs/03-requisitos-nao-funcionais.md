@@ -1,6 +1,6 @@
 # Dado Viciado — Requisitos Não Funcionais
 
-> Última atualização: 07/12/2026
+> Última atualização: 15/12/2026
 
 Como o sistema precisa se comportar, com metas que dá para testar. Valores marcados com *(sugestão)* foram propostos pelo Claude.
 
@@ -93,7 +93,7 @@ Num RPG de investigação, um segredo vazado estraga a campanha. Por isso, o que
 
 | ID | Requisito | Meta |
 | --- | --- | --- |
-| RNF-32 | Compressão no envio | Imagens são convertidas para WebP e vídeos para WebM antes de guardar |
+| RNF-32 | Compressão no envio | Imagens são convertidas para WebP antes de guardar. Vídeos (mapas animados) são aceitos em WebM ou MP4, como vieram, sem conversão (DT-11) |
 | RNF-33 | Limite por arquivo | Imagem até 10 MB e vídeo (mapa animado) até 50 MB, já depois da compressão *(sugestão)* |
 | RNF-34 | Cache no aparelho | Cada arquivo é baixado uma vez por aparelho. Nas sessões seguintes, vem do cache |
 | RNF-35 | Custo zero | Tudo cabe nos planos gratuitos: Vercel Hobby, Supabase Free e Cloudflare R2 Free |

@@ -66,10 +66,12 @@ Project documentation (in Brazilian Portuguese) lives in [`Docs/`](Docs):
 - [Business rules](Docs/04-regras-de-negocio.md)
 - [Domain model](Docs/05-modelo-de-dominio.md)
 - [Use cases](Docs/06-casos-de-uso.md)
+- [Architectural drivers](Docs/07-drivers-arquiteturais.md)
+- [Technical decisions](Docs/08-decisoes-tecnicas.md)
 
 ## Tech stack
 
-- **Frontend:** React, Vite, TypeScript
+- **Frontend:** React, Vite, TypeScript, React Router, Tailwind CSS
 - **Backend:** Node.js on Vercel Functions
 - **Database, auth and realtime:** Supabase (Postgres, Discord login, Realtime)
 - **File storage:** Cloudflare R2
@@ -81,7 +83,7 @@ Web-first, designed to become a mobile app later (PWA, then Capacitor).
 
 ## Status
 
-🚧 In planning: vision, requirements, business rules and domain model and use cases are done; architectural drivers are next.
+🚧 In planning: vision, requirements, business rules and domain model, use cases, architectural drivers and technical decisions are done; ADRs are next.
 
 ## Disclaimer
 

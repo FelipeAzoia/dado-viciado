@@ -21,6 +21,8 @@ A visão completa, as personas, os pilares e as decisões estão em `Docs/01-vis
 | `Docs/04-regras-de-negocio.md` | 43 regras da mesa (RN) + regras de Ordem Paranormal (OP) | Pronto |
 | `Docs/05-modelo-de-dominio.md` | Modelo conceitual de domínio: 5 áreas, entidades e relações (diagramas Mermaid) | Pronto |
 | `Docs/06-casos-de-uso.md` | 12 casos de uso dos fluxos complexos, com fluxos alternativos e exceções | Pronto |
+| `Docs/07-drivers-arquiteturais.md` | Objetivos, restrições, atributos de qualidade com cenários testáveis, riscos | Pronto |
+| `Docs/08-decisoes-tecnicas.md` | 22 decisões técnicas (DT-01 a DT-22) ligadas aos drivers | Pronto |
 
 Atualize esta tabela quando um documento for criado ou mudar de status.
 
@@ -91,6 +93,8 @@ Tudo na nuvem, em planos gratuitos. Projeto sem fins comerciais (requisito do pl
 | Banco e login | Supabase (Postgres + Auth, login pelo Discord) |
 | Tempo real | Supabase Realtime (broadcast e presence). **Não** usar WebSocket nas funções da Vercel: as conexões caem após alguns minutos |
 | Arquivos | Cloudflare R2 (mapas, mapas animados, tokens, retratos, documentos) |
+| Front: navegação e estilo | React Router + Tailwind CSS |
+| Front: dados e estado | Cliente do Supabase com hooks próprios; estado com recursos do React. **Sem** TanStack Query, Zustand ou Radix UI (DT-19) |
 | Validação | Zod, com esquemas compartilhados |
 | Testes | Vitest (unitário) + Playwright (ponta a ponta) |
 | Monorepo | pnpm workspaces (+ Turborepo, opcional) |
@@ -109,10 +113,14 @@ Docs/
 Princípios de arquitetura:
 
 - **Regras de visibilidade no banco (RLS do Supabase)**, nunca só no front.
+- **Canais privados por público** no Realtime: `todos`, `mestre` e um por jogador (DT-06).
+- **Ações compartilhadas são funções no banco** que conferem permissão, gravam e publicam no canal certo, numa transação (DT-07). O sorteio dos dados acontece dentro delas (DT-08).
+- **Neblina calculada no banco com PostGIS:** jogadores não recebem o que está sob a neblina (DT-09).
+- **A ficha guarda só as escolhas do jogador;** os valores calculados vêm do módulo do sistema (DT-10).
 - **O resultado do dado é sorteado antes da animação.** A física só mostra o resultado.
 - **Eventos de tempo real** com nomes e tipos definidos em `packages/shared` (ex.: `token:mover`, `dado:rolar`, `neblina:revelar`).
 - **Um módulo por sistema de RPG** em `packages/sistemas/`. Sistema novo = pasta nova, sem mexer no resto.
-- **Arquivos:** comprimir no upload (WebP para imagens, WebM para vídeos), limite de tamanho por arquivo, cache no navegador.
+- **Arquivos:** envio direto ao R2 com URL assinada; imagens convertidas para WebP; vídeos aceitos em WebM ou MP4, até 50 MB, sem conversão; nome pelo conteúdo e cache permanente (DT-11, DT-12).
 - **App futuro:** PWA e depois Capacitor. Não usar React Native.
 
 Não troque nem adicione bibliotecas importantes sem propor antes ao Felipe.
