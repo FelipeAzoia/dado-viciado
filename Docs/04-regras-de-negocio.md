@@ -1,8 +1,8 @@
 # Dado Viciado — Regras de Negócio
 
-> Última atualização: 07/12/2026
+> Última atualização: 15/12/2026
 
-As regras da **mesa** (RN-01 a RN-40) valem para qualquer sistema de RPG. As regras do **sistema** (OP-01 em diante) são de Ordem Paranormal e ficam no módulo dele. A coluna "Usada em" liga cada regra aos requisitos funcionais. Os IDs não mudam, mesmo quando a regra muda de seção.
+As regras da **mesa** (RN-01 a RN-42) valem para qualquer sistema de RPG. As regras do **sistema** (OP-01 em diante) são de Ordem Paranormal e ficam no módulo dele. A coluna "Usada em" liga cada regra aos requisitos funcionais. Os IDs não mudam, mesmo quando a regra muda de seção.
 
 ## Papéis e permissões
 
@@ -50,6 +50,7 @@ As regras da **mesa** (RN-01 a RN-40) valem para qualquer sistema de RPG. As reg
 | RN-28 | Vários tokens do mesmo personagem compartilham a vida da ficha. É o oposto das criaturas, em que cada token tem vida própria (RN-12). | RF-62 |
 | RN-36 | NPC serve só para narrar e não tem ficha de combate. Para lutar, o mestre cria uma criatura separada. | RF-82 |
 | RN-37 | Para os jogadores, tokens de NPC e de criatura são indistinguíveis: os dois mostram só o nome. | RF-83, RF-84 |
+| RN-41 | NPCs ficam na biblioteca pessoal do mestre e podem ser reusados em várias campanhas. Cada campanha escolhe quais NPCs usa. | RF-82 |
 
 ## Mesa, visão e neblina
 
@@ -76,7 +77,8 @@ As regras da **mesa** (RN-01 a RN-40) valem para qualquer sistema de RPG. As reg
 | --- | --- | --- |
 | RN-34 | O modo de cena ativo vale para todos os jogadores da campanha ao mesmo tempo. O mestre nunca é afetado por ele. | RF-79 |
 | RN-35 | As regras do modo ativo valem sobre as preferências dos jogadores: câmera presa vale sobre navegar livre, e a exibição definida pelo modo vale sobre a escolha de cada um (RN-33). | RF-77, RF-79 |
-| RN-38 | Documento mostrado some para todos quando o mestre fecha. Documento entregue fica na pasta de pistas do jogador, que pode mostrá-lo aos outros. | RF-87, RF-88, RF-89 |
+| RN-38 | Documentos pertencem à campanha toda. Documento mostrado some para todos quando o mestre fecha. Documento entregue fica na pasta de pistas do jogador, que pode acessá-lo a qualquer momento e mostrá-lo aos outros. | RF-86, RF-87, RF-88, RF-89 |
+| RN-42 | O mestre mostra uma coisa por vez na tela (um documento ou um retrato de NPC) e escolhe quem vê: todos os jogadores ou só alguns. Mostrar algo novo fecha o anterior. | RF-85, RF-87 |
 | RN-40 | Só o mestre controla o tracker de combate. Todos veem a ordem completa, com nome e imagem. | RF-90 |
 
 ## Regras do sistema Ordem Paranormal

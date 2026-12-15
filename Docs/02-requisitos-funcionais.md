@@ -1,6 +1,6 @@
 # Dado Viciado — Requisitos Funcionais
 
-> Última atualização: 07/12/2026
+> Última atualização: 15/12/2026
 
 ## Como ler
 
@@ -664,7 +664,9 @@ Como mestre, quero consultar rapidamente como cada NPC fala e age, para atuar na
 
 - Campos: nome, retrato e uma descrição livre de como ele fala e age.
 - O NPC é só para narrar e não tem ficha de combate. Se ele for lutar, o mestre cria uma criatura separada (RN-36).
-- Lista de NPCs da campanha, com busca. Só o mestre vê (RN-39).
+- Os NPCs ficam na biblioteca pessoal do mestre, numa aba própria, e podem ser reusados em outras campanhas (RN-41).
+- O mestre escolhe quais NPCs entram em cada campanha. Na hora de jogar, a lista mostra só esses, com busca.
+- Só o mestre vê os NPCs (RN-39).
 
 **RF-83 · Token de NPC**
 
@@ -680,17 +682,19 @@ Como mestre, quero consultar rapidamente como cada NPC fala e age, para atuar na
 
 Como mestre, quero mostrar o rosto do NPC enquanto narro, para os jogadores saberem com quem estão falando.
 
-- O mestre abre o retrato do NPC na tela de todos.
+- O mestre abre o retrato do NPC na tela e escolhe quem vê: todos os jogadores ou só alguns (RN-42).
 - O retrato fica aberto até o mestre fechar.
+- Só uma coisa fica na tela por vez: abrir um retrato fecha o que estava sendo mostrado antes (RN-42).
 
 **RF-86 · Criar documentos**
 
 - O mestre cria documentos dentro da mesa: cartas, textos e enigmas, ou anexa imagens.
-- Os documentos ficam numa lista da campanha, que só o mestre vê até mostrar ou entregar.
+- Os documentos ficam na campanha toda, não numa sessão. A lista só o mestre vê até mostrar ou entregar.
 
 **RF-87 · Mostrar documento**
 
-- O mestre mostra um documento na tela de todos, por exemplo algo escrito numa parede.
+- O mestre mostra um documento na tela, por exemplo algo escrito numa parede, e escolhe quem vê: todos os jogadores ou só alguns (RN-42).
+- Só uma coisa fica na tela por vez: mostrar um documento fecha o que estava sendo mostrado antes (RN-42).
 - Quando o mestre fecha, ninguém vê mais (RN-38).
 
 **RF-88 · Entregar documento**
@@ -756,9 +760,11 @@ Estas regras vão para o documento de Regras de Negócio. Aqui ficam só listada
 | RN-35 | As regras do modo ativo valem sobre as preferências dos jogadores: câmera presa vale sobre navegar livre, e a exibição definida pelo modo vale sobre a escolha de cada um (RN-33). |
 | RN-36 | NPC serve só para narrar e não tem ficha de combate. Para lutar, o mestre cria uma criatura separada. |
 | RN-37 | Para os jogadores, tokens de NPC e de criatura são indistinguíveis: os dois mostram só o nome. |
-| RN-38 | Documento mostrado some para todos quando o mestre fecha. Documento entregue fica na pasta de pistas do jogador, que pode mostrá-lo aos outros. |
+| RN-38 | Documentos pertencem à campanha toda. Documento mostrado some para todos quando o mestre fecha. Documento entregue fica na pasta de pistas do jogador, que pode acessá-lo a qualquer momento e mostrá-lo aos outros. |
 | RN-39 | O caderno do mestre, os NPCs e os documentos ainda não mostrados só o mestre vê. |
 | RN-40 | Só o mestre controla o tracker de combate. Todos veem a ordem completa, com nome e imagem. |
+| RN-41 | NPCs ficam na biblioteca pessoal do mestre e podem ser reusados em várias campanhas. Cada campanha escolhe quais NPCs usa. |
+| RN-42 | O mestre mostra uma coisa por vez na tela (um documento ou um retrato de NPC) e escolhe quem vê: todos os jogadores ou só alguns. Mostrar algo novo fecha o anterior. |
 
 ## Pontos em aberto
 
@@ -772,4 +778,4 @@ Estas regras vão para o documento de Regras de Negócio. Aqui ficam só listada
 
 ## Próximos passos
 
-Todas as fases estão levantadas: 90 requisitos funcionais e 40 regras de negócio. O próximo passo é confirmar as sugestões marcadas e escrever os Requisitos Não Funcionais.
+Todas as fases estão levantadas: 90 requisitos funcionais e 42 regras de negócio. A versão completa e atualizada das regras está em `04-regras-de-negocio.md`.
