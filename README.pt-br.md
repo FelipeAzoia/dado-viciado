@@ -63,6 +63,7 @@ A documentação do projeto fica em [`Docs/`](Docs):
 - [Requisitos não funcionais](Docs/03-requisitos-nao-funcionais.md)
 - [Regras de negócio](Docs/04-regras-de-negocio.md)
 - [Modelo de domínio](Docs/05-modelo-de-dominio.md)
+- [Casos de uso](Docs/06-casos-de-uso.md)
 
 ## Stack técnica
 
@@ -78,7 +79,7 @@ Web primeiro, pensada para virar app depois (PWA e, em seguida, Capacitor).
 
 ## Status
 
-🚧 Em planejamento: visão, requisitos, regras de negócio e modelo de domínio concluídos; os casos de uso são o próximo passo.
+🚧 Em planejamento: visão, requisitos, regras de negócio e modelo de domínio e casos de uso concluídos; os drivers arquiteturais são o próximo passo.
 
 ## Aviso
 

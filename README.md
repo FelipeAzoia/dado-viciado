@@ -65,6 +65,7 @@ Project documentation (in Brazilian Portuguese) lives in [`Docs/`](Docs):
 - [Non-functional requirements](Docs/03-requisitos-nao-funcionais.md)
 - [Business rules](Docs/04-regras-de-negocio.md)
 - [Domain model](Docs/05-modelo-de-dominio.md)
+- [Use cases](Docs/06-casos-de-uso.md)
 
 ## Tech stack
 
@@ -80,7 +81,7 @@ Web-first, designed to become a mobile app later (PWA, then Capacitor).
 
 ## Status
 
-🚧 In planning: vision, requirements, business rules and domain model are done; use cases are next.
+🚧 In planning: vision, requirements, business rules and domain model and use cases are done; architectural drivers are next.
 
 ## Disclaimer
 

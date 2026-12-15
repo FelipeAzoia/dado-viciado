@@ -18,8 +18,9 @@ A visão completa, as personas, os pilares e as decisões estão em `Docs/01-vis
 | `Docs/01-visao-do-produto.md` | Visão, personas, pilares, fichas, fases, decisões | Pronto |
 | `Docs/02-requisitos-funcionais.md` | 90 requisitos funcionais em 6 fases (histórias + critérios de aceite) | Pronto |
 | `Docs/03-requisitos-nao-funcionais.md` | 44 requisitos não funcionais com metas testáveis | Pronto |
-| `Docs/04-regras-de-negocio.md` | 42 regras da mesa (RN) + regras de Ordem Paranormal (OP) | Pronto |
+| `Docs/04-regras-de-negocio.md` | 43 regras da mesa (RN) + regras de Ordem Paranormal (OP) | Pronto |
 | `Docs/05-modelo-de-dominio.md` | Modelo conceitual de domínio: 5 áreas, entidades e relações (diagramas Mermaid) | Pronto |
+| `Docs/06-casos-de-uso.md` | 12 casos de uso dos fluxos complexos, com fluxos alternativos e exceções | Pronto |
 
 Atualize esta tabela quando um documento for criado ou mudar de status.
 
